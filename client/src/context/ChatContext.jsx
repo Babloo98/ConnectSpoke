@@ -55,7 +55,7 @@ export function ChatProvider({ children }) {
 
   // Initialize socket connection
   useEffect(() => {
-    const socket = io('http://localhost:3001', {
+    const socket = io('http://connectspoke-production.up.railway.app', {
       transports: ['websocket', 'polling']
     })
 
